@@ -13,7 +13,7 @@ A fun, colorful drawing PWA for kids — works great on iPad Mini!
 
 ## Use it
 
-Visit the live app: **https://joahg.github.io/doodle-pad/**
+Visit the live app: **https://www.joahg.com/doodle-pad/**
 
 ### Install on iPad / iPhone
 

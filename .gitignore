@@ -1,0 +1,4 @@
+.DS_Store
+make_icons.py
+__pycache__/
+*.pyc
